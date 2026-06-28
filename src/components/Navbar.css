@@ -1,0 +1,63 @@
+.header {
+  width: 100%;
+  font-family: Arial;
+}
+
+.topbar {
+  background: #e6d5c3;
+  text-align: center;
+  padding: 8px;
+  font-size: 12px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: white;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+}
+
+.links a {
+  text-decoration: none;
+  color: black;
+}
+
+.icons {
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+}
+.cart-icon{
+    position:relative;
+    color:#222;
+    text-decoration:none;
+    font-size:22px;
+}
+
+.cart-badge{
+    position:absolute;
+    top:-8px;
+    right:-10px;
+    width:20px;
+    height:20px;
+    background:#c89b6d;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:12px;
+    font-weight:600;
+}

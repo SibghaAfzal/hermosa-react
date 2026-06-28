@@ -1,0 +1,113 @@
+.register-page{
+    min-height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f8f4ef;
+}
+
+.register-card{
+    width:430px;
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.register-card h2{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.register-card p{
+    text-align:center;
+    color:#777;
+}
+
+.input-box{
+    display:flex;
+    align-items:center;
+    border:1px solid #ddd;
+    margin-top:20px;
+    padding:12px;
+    border-radius:8px;
+}
+
+.input-box input{
+    flex:1;
+    border:none;
+    outline:none;
+    margin-left:10px;
+}
+
+.eye{
+    border:none;
+    background:none;
+    cursor:pointer;
+}
+
+.strength{
+    text-align:left;
+    margin-top:15px;
+    font-weight:600;
+}
+
+.weak{
+    color:red;
+}
+
+.medium{
+    color:orange;
+}
+
+.strong{
+    color:green;
+}
+
+.register-options{
+    display:flex;
+    justify-content:space-between;
+    margin:20px 0;
+    font-size:14px;
+}
+
+.register-options a{
+    text-decoration:none;
+    color:#b48a5a;
+}
+
+.register-btn{
+    width:100%;
+    padding:14px;
+    background:#d8c3a5;
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.register-btn:hover{
+    background:#b48a5a;
+    color:white;
+}
+
+.register{
+    margin-top:20px;
+}
+
+.register a{
+    color:#b48a5a;
+    text-decoration:none;
+    font-weight:600;
+}
+.already{
+    margin-top:20px;
+    text-align:center;
+}
+
+.already a{
+    color:#b48a5a;
+    text-decoration:none;
+    font-weight:600;
+}
